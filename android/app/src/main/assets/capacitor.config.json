@@ -1,0 +1,6 @@
+{
+	"appId": "com.workbuddy.worklog",
+	"appName": "工作随手记",
+	"webDir": "www",
+	"bundledWebRuntime": false
+}

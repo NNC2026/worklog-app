@@ -1,0 +1,16 @@
+{
+  "name": "work-log-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "教师每日工作记录 App（本地存储，离线可用）",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/core": "^8.7.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.2"
+  }
+}
